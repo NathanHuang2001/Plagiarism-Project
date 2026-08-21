@@ -1,3 +1,6 @@
+This project is a modification of pinecone's code in order to make it function on an Unix machine.
+For more detail: https://www.pinecone.io/learn/plagiarism-detection/
+
 Installations on terminal window if missing module:
 pip install pandas
 pip install torch
